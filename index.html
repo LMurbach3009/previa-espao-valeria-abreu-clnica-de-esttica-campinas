@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espaço Valeria Abreu | Clínica de Estética em Campinas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        body { font-family: 'Jost', sans-serif; background-color: #FFF; color: #000; }
+        .bottom-bar { transform: translateY(100%); transition: transform 0.6s ease; }
+        .bottom-bar.visible { transform: translateY(0); }
+    </style>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brand: { 500: '#E9C46A' } } } } }
+    </script>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-xl font-medium tracking-widest uppercase">Espaço Valeria Abreu</div>
+            <a href="https://wa.me/5519999790112" class="text-sm font-medium hover:text-brand-500 transition-colors">(19) 99979-0112</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 px-6 max-w-4xl mx-auto text-center min-h-[70dvh] flex flex-col justify-center">
+        <h1 class="text-4xl md:text-6xl font-light leading-tight mb-6">
+            Revele a sua <span class="font-medium">melhor versão</span>.
+        </h1>
+        <p class="text-gray-500 text-lg md:text-xl mb-10 font-light">
+            Tratamentos estéticos faciais e corporais personalizados no Cambuí, Campinas.
+        </p>
+        <div>
+            <a href="https://wa.me/5519999790112" class="bg-black text-white px-10 py-4 font-medium hover:bg-gray-800 transition-colors uppercase tracking-widest text-sm">
+                Agendar Avaliação
+            </a>
+        </div>
+    </section>
+
+    <!-- Visual -->
+    <section class="px-6 max-w-7xl mx-auto mb-24">
+        <div class="w-full h-[500px] bg-gray-100 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Procedimento Estético" class="w-full h-full object-cover grayscale opacity-90">
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-24 bg-gray-50 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-light tracking-tight mb-12 text-center">Nossos Cuidados</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-8 border border-gray-100">
+                    <h3 class="font-medium text-lg mb-2">Estética Facial</h3>
+                    <p class="text-gray-500 text-sm font-light">Limpeza de pele, peelings e revitalização profunda.</p>
+                </div>
+                <div class="bg-white p-8 border border-gray-100">
+                    <h3 class="font-medium text-lg mb-2">Estética Corporal</h3>
+                    <p class="text-gray-500 text-sm font-light">Massagens, drenagem e redução de medidas.</p>
+                </div>
+                <div class="bg-white p-8 border border-gray-100">
+                    <h3 class="font-medium text-lg mb-2">Terapias de Spa</h3>
+                    <p class="text-gray-500 text-sm font-light">Momentos de relaxamento para corpo e mente.</p>
+                </div>
+                <div class="bg-white p-8 border border-gray-100">
+                    <h3 class="font-medium text-lg mb-2">Harmonização</h3>
+                    <p class="text-gray-500 text-sm font-light">Procedimentos estéticos avançados com naturalidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location -->
+    <section class="py-24 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h2 class="text-3xl font-light mb-6">Localização Privilegiada</h2>
+            <div class="space-y-6">
+                <div>
+                    <p class="font-medium">Espaço Valeria Abreu</p>
+                    <p class="text-gray-500 font-light">R. dos Alecrins, 395 - Cambuí<br>Campinas - SP, 13024-410</p>
+                </div>
+                <div>
+                    <p class="font-medium">Contato</p>
+                    <p class="text-gray-500 font-light">(19) 99979-0112</p>
+                </div>
+            </div>
+        </div>
+        <div class="h-[400px] bg-gray-100">
+            <iframe src="https://maps.google.com/maps?q=R.%20dos%20Alecrins,%20395%20-%20Cambu%C3%AD,%20Campinas&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="grayscale"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-xs text-gray-400 font-light border-t border-gray-100">
+        Prévia conceitual produzida por Antigravity. Não é um site oficial deste estabelecimento.
+    </footer>
+
+    <!-- Fixed Bottom Bar -->
+    <div id="contactBar" class="bottom-bar fixed bottom-0 left-0 w-full pt-16 pb-8 px-6 bg-gradient-to-t from-white via-white/90 to-transparent z-40 flex justify-center pointer-events-none">
+        <div class="pointer-events-auto bg-black text-white px-8 py-4 font-medium shadow-2xl flex items-center gap-3">
+            Para mais informações entre em contato: <a href="https://wa.me/5519999790112" class="font-semibold underline">(19) 99979-0112</a>
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const bar = document.getElementById('contactBar');
+            if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 200) {
+                bar.classList.add('visible');
+            } else {
+                bar.classList.remove('visible');
+            }
+        });
+    </script>
+</body>
+</html>
